@@ -1,0 +1,64 @@
+.App {
+  min-height: 100vh;
+  background-color: #f4f4f6;
+  padding: 32px 16px;
+}
+
+.movie-list-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.movie-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 560px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.movie-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #1a1a1a;
+}
+
+.movie-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.movie-info p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.movie-genres {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.genre-badge {
+  padding: 4px 14px;
+  background-color: #e8a08d;
+  border-radius: 999px;
+  font-size: 15px;
+  color: #1a1a1a;
+}
